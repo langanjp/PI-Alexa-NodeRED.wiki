@@ -8,7 +8,7 @@
      * Import toPI.json and make required changes  
           * Note: You will only be using the National Weather Service flow, you can ignore or remove the Raspberry PI and ERCOT sections 
 
-## Create Amazon Skill
+## Create Amazon Alexa Skill
 * Navigate to https://developer.amazon.com/edw/home.html#/skills  
      * Use your normal Amazon account to login as a developer  
      * If you don't have an Amazon account, you will need to make one  
