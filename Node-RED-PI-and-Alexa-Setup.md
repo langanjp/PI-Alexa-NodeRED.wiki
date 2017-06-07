@@ -29,7 +29,7 @@
           * This is where you train Alexa how to interact with the intents model
           * Copy [alexa-sample-utterances.txt](https://github.com/langanjp/PI-Alexa-NodeRED/blob/master/Alexa/alexa-sample-utterances.txt) into the Sample Utterances window
 3. Configuration
-     * You defined the service endpoint here: https://<your url>/alexapi
+     * Input your service endpoint here: https://yoururl/alexapi
      * Account linking: No
      * Permissions: No additional (nothing checked)
 4. SSL Certificate
