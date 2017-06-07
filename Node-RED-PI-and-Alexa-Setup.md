@@ -1,6 +1,6 @@
 ## Initial setup for PI and Node-RED from pre-requisite: https://github.com/langanjp/PI-NodeRed
 * Follow the instructions in the link https://github.com/langanjp/PI-NodeRed/wiki/Importing-Node-RED-flows-and-PI-AF#importing-af-templates-and-hierarchy
-     * Be sure to set up of piserver attribute
+     * Be sure to set up the piserver attribute
      * Be sure to import externalservices.xml
      * Note: you do not need to import rpi.xml
 * Follow the instructions in the link: https://github.com/langanjp/PI-NodeRed/wiki/Importing-Node-RED-flows-and-PI-AF#importing-node-red-flows 
@@ -17,7 +17,7 @@
 * You will input information in a number of steps (click "Next" at the bottom of each page to move to the next step):  
 1. Skill Information  
      * Pick any name that you want (this is only important if you ever publish the skill)  
-     * Use pie as the invocation name (otherwise Alexa sometimes gets confused with using just PI  
+     * Use pie as the invocation name (otherwise Alexa sometimes gets confused with using just PI)  
 2. Interaction Model  
      * Intent schema  
           * Intents are the information (e.g. objects / elements / attributes) that are needed for the skill to work  
